@@ -1,0 +1,22 @@
+# Credentials — NEVER commit these
+.env
+linkedin_token.json
+
+# Database (personal data)
+dashboard/linkedin.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Reports output
+data/*.md
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
