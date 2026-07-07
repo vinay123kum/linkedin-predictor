@@ -201,4 +201,4 @@ linkedin-predictor/
 ---
 
 ## Built by
-[Revv Growth](https://revvgrowth.com) — used in production for B2B SaaS LinkedIn Ads accounts across India and SEA.
+Used in production for B2B SaaS LinkedIn Ads accounts.
