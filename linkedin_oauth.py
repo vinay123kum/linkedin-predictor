@@ -36,7 +36,7 @@ class _CallbackHandler(BaseHTTPRequestHandler):
         else:
             self.send_response(400)
             self.end_headers()
-            self.wfile.write(b"<h1>Error — no authorization code found.</h1>")
+            self.wfile.write(b"<h1>Error: no authorization code found.</h1>")
 
     def log_message(self, *args):
         pass

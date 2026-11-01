@@ -10,7 +10,7 @@ from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-DB_PATH = os.path.join(os.path.dirname(__file__), 'linkedin.db')
+DB_PATH = os.environ.get('LINKEDIN_DB') or os.path.join(os.path.dirname(__file__), 'linkedin.db')
 STATIC_DIR = os.path.join(os.path.dirname(__file__), 'static')
 FORECAST_CSV = os.path.join(
     os.path.dirname(__file__), '..', 'data', 'forecast.csv'

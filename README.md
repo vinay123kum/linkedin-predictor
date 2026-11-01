@@ -1,5 +1,9 @@
 # LinkedIn Predictor
 
+![LinkedIn Predictor dashboard](docs/dashboard.png)
+
+*Sample data: campaign names and numbers are made up. Run `python seed_demo.py`, then start the dashboard with `LINKEDIN_DB=dashboard/linkedin.demo.db` to see it without a LinkedIn token.*
+
 A predictive analytics dashboard for LinkedIn Ads.
 
 Connects to your LinkedIn Ads account via API, pulls raw campaign and creative data, and surfaces what Campaign Manager never shows you in one place:

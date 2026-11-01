@@ -25,7 +25,7 @@ DASHBOARD_PORT = int(os.getenv("DASHBOARD_PORT", 8765))
 # Each value is a list of strings — if ANY string appears in the campaign name
 # (case-insensitive), that campaign belongs to this segment.
 #
-# Example below matches Bureau ID's naming convention.
+# Example segments only.
 # Replace with your own segment names and keywords.
 #
 SEGMENTS = {
